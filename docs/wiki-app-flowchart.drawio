@@ -1,0 +1,132 @@
+<mxfile host="app.diagrams.net" type="device">
+  <diagram id="wiki-app-flow" name="Wiki App Flowchart">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title bar -->
+        <mxCell id="title" value="Wiki App Flowchart" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0000CC;fontColor=#FFFFFF;fontSize=20;fontStyle=1;strokeColor=#0000CC;" vertex="1" parent="1">
+          <mxGeometry x="20" y="10" width="810" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#00A300;strokeColor=#00A300;fontColor=#000000;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="250" y="70" width="40" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="user" value="User" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#00A300;strokeColor=#00A300;fontColor=#000000;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="460" y="70" width="40" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Have an account? -->
+        <mxCell id="haveAccount" value="Have&lt;br&gt;an account" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FF8C8C;strokeColor=#B85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="300" y="200" width="190" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Register -->
+        <mxCell id="register" value="Register" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4D9BE6;strokeColor=#1F4E79;fontColor=#000000;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="590" y="215" width="180" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Username / Password -->
+        <mxCell id="credential" value="Username&lt;br&gt;Password" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FF8C8C;strokeColor=#B85450;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="600" y="300" width="160" height="130" as="geometry" />
+        </mxCell>
+
+        <!-- Login -->
+        <mxCell id="login" value="Login" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4D9BE6;strokeColor=#1F4E79;fontColor=#000000;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="300" y="400" width="190" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Wiki Portal -->
+        <mxCell id="portal" value="Wiki Portal" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#4CDA64;strokeColor=#2E7D32;fontColor=#000000;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="290" y="520" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- View Articles -->
+        <mxCell id="viewArticles" value="View Articles" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#BFBFBF;strokeColor=#666666;fontColor=#000000;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="600" y="490" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Comment -->
+        <mxCell id="comment" value="Comment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#BFBFBF;strokeColor=#666666;fontColor=#000000;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="600" y="560" width="200" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Database -->
+        <mxCell id="db" value="Database&lt;br&gt;(MySQL)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedBox=1;size=15;fillColor=#FFF56B;strokeColor=#B09500;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="95" y="510" width="150" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Admin Console -->
+        <mxCell id="adminConsole" value="Admin Console" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FF6B6B;strokeColor=#B85450;fontColor=#000000;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="305" y="660" width="190" height="44" as="geometry" />
+        </mxCell>
+
+        <!-- CRUD -->
+        <mxCell id="create" value="Create Articles" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#595959;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="30" y="800" width="190" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="edit" value="Edit Articles" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#595959;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="345" y="800" width="150" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="delete" value="Delete Articles" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#9E9E9E;strokeColor=#595959;fontColor=#FFFFFF;fontStyle=1;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="640" y="800" width="190" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e_admin_have" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.25;entryY=0;" edge="1" parent="1" source="admin" target="haveAccount">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_user_have" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.75;entryY=0;" edge="1" parent="1" source="user" target="haveAccount">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_have_no" value="No" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.5;entryX=0.25;entryY=0;fontStyle=1;fontSize=11;" edge="1" parent="1" source="haveAccount" target="register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_have_yes" value="Yes" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontStyle=1;fontSize=11;" edge="1" parent="1" source="haveAccount" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_reg_cred" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="register" target="credential">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cred_reg" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=1;exitY=0.25;entryX=1;entryY=0.5;" edge="1" parent="1" source="credential" target="register">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_cred_login" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="credential" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_login_portal" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="login" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_portal_view" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.3;entryX=0;entryY=0.5;" edge="1" parent="1" source="portal" target="viewArticles">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_view_portal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.75;entryX=1;entryY=0.3;" edge="1" parent="1" source="viewArticles" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_portal_comment" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=1;exitY=0.7;entryX=0;entryY=0.5;" edge="1" parent="1" source="portal" target="comment">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_comment_portal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.25;entryX=1;entryY=0.7;" edge="1" parent="1" source="comment" target="portal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_portal_admin" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="portal" target="adminConsole">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_db" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0;exitY=0.5;entryX=0.5;entryY=1;" edge="1" parent="1" source="adminConsole" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_create" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="adminConsole" target="create">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_edit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="adminConsole" target="edit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_admin_delete" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="adminConsole" target="delete">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
